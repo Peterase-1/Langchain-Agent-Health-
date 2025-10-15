@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+config.bat
